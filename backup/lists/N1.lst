@@ -17,7 +17,9 @@
 /home/Backup/,/home/share/Backup/${HOST}/${MONTH},
 /home/Backup/,/home/share/Backup/${HOST}/${WEEK},
 #Backup to other devices
-/home/share/Backup/${HOST}/,oect:/home/share/Backup/${HOST},
-/home/share/Backup/${HOST}/,macmini:/Users/kingwoo/ExternalDisk/Backup/${HOST},
+#/home/share/Backup/${HOST}/,Macmini:/Users/kingwoo/ExternalDisk/Backup/${HOST},
 #Backup from other devices
-macmini:/Users/kingwoo/ExternalDisk/,/home/share/,--exclude temp --exclude lost* --exclude Download --exclude LocalDatas --exclude .fseventsd  --exclude .DS_Store --exclude '.??*' --exclude Music
+#Macmini:/Users/kingwoo/ExternalDisk/,/home/share/,--exclude temp --exclude lost* --exclude Download --exclude LocalDatas --exclude .fseventsd  --exclude .DS_Store --exclude '.??*' --exclude Music
+#Backup all
+/home/share/Backup/,jdc:/media/AiCard_01/Backup/,--rsync-path=/opt/bin/rsync
+
